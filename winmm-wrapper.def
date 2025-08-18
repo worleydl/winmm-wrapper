@@ -1,0 +1,46 @@
+LIBRARY uwpmm 
+
+EXPORTS
+    ; These are the funcs needed by fmodex which is the only reason for this expedition
+    ; Expanded to funs req'd by zandronum
+
+    midiOutReset=C:/Windows/System32/Forwarders/winmm.midiOutReset
+    midiOutShortMsg=C:/Windows/System32/Forwarders/winmm.midiOutShortMsg
+    midiOutPrepareHeader=C:/Windows/System32/Forwarders/winmm.midiOutPrepareHeader
+    midiOutUnprepareHeader=C:/Windows/System32/Forwarders/winmm.midiOutUnprepareHeader
+    midiOutGetDevCapsA=C:/Windows/System32/Forwarders/winmm.midiOutGetDevCapsA
+    midiOutGetNumDevs=C:/Windows/System32/Forwarders/winmm.midiOutGetNumDevs
+    midiOutGetVolume=C:/Windows/System32/Forwarders/winmm.midiOutGetVolume
+    midiOutSetVolume=C:/Windows/System32/Forwarders/winmm.midiOutSetVolume
+    midiStreamStop=C:/Windows/System32/Forwarders/winmm.midiStreamStop
+    midiStreamRestart=C:/Windows/System32/Forwarders/winmm.midiStreamRestart
+    midiStreamOut=C:/Windows/System32/Forwarders/winmm.midiStreamOut
+    midiStreamProperty=C:/Windows/System32/Forwarders/winmm.midiStreamProperty
+    midiStreamClose=C:/Windows/System32/Forwarders/winmm.midiStreamClose
+    midiStreamOpen=C:/Windows/System32/Forwarders/winmm.midiStreamOpen
+    timeBeginPeriod=C:/Windows/System32/Forwarders/winmm.timeBeginPeriod
+    timeEndPeriod=C:/Windows/System32/Forwarders/winmm.timeEndPeriod
+    timeGetDevCaps=C:/Windows/System32/Forwarders/winmm.timeGetDevCaps
+    timeGetTime=C:/Windows/System32/Forwarders/winmm.timeGetTime
+    waveInAddBuffer=C:/Windows/System32/Forwarders/winmm.waveInAddBuffer
+    waveInClose=C:/Windows/System32/Forwarders/winmm.waveInClose
+    waveInGetDevCapsA=C:/Windows/System32/Forwarders/winmm.waveInGetDevCapsA
+    waveInGetDevCapsW=C:/Windows/System32/Forwarders/winmm.waveInGetDevCapsW
+    waveInGetNumDevs=C:/Windows/System32/Forwarders/winmm.waveInGetNumDevs
+    waveInOpen=C:/Windows/System32/Forwarders/winmm.waveInOpen
+    waveInPrepareHeader=C:/Windows/System32/Forwarders/winmm.waveInPrepareHeader
+    waveInReset=C:/Windows/System32/Forwarders/winmm.waveInReset
+    waveInStart=C:/Windows/System32/Forwarders/winmm.waveInStart
+    waveInUnprepareHeader=C:/Windows/System32/Forwarders/winmm.waveInUnprepareHeader
+    waveOutClose=C:/Windows/System32/Forwarders/winmm.waveOutClose
+    waveOutGetDevCapsA=C:/Windows/System32/Forwarders/winmm.waveOutGetDevCapsA
+    waveOutGetDevCapsW=C:/Windows/System32/Forwarders/winmm.waveOutGetDevCapsW
+    waveOutGetNumDevs=C:/Windows/System32/Forwarders/winmm.waveOutGetNumDevs
+    waveOutGetPosition=C:/Windows/System32/Forwarders/winmm.waveOutGetPosition
+    waveOutOpen=C:/Windows/System32/Forwarders/winmm.waveOutOpen
+    waveOutPrepareHeader=C:/Windows/System32/Forwarders/winmm.waveOutPrepareHeader
+    waveOutReset=C:/Windows/System32/Forwarders/winmm.waveOutReset
+    waveOutUnprepareHeader=C:/Windows/System32/Forwarders/winmm.waveOutUnprepareHeader
+    waveOutWrite=C:/Windows/System32/Forwarders/winmm.waveOutWrite
+    ; Stubbed out due to missing impl in uwp sandbox
+    mciSendCommandA
